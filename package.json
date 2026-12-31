@@ -1,0 +1,31 @@
+{
+  "name": "@local/selection-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "划词助手：在任意 Windows 应用中选中文字后弹出悬浮工具栏，调用 DSH 的模型做翻译、解释、总结、优化，或搜索、复制、引用到当前对话。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ExplodingRDX/dsh-selection-assistant.git"
+  },
+  "homepage": "https://github.com/ExplodingRDX/dsh-selection-assistant#readme",
+  "bugs": {
+    "url": "https://github.com/ExplodingRDX/dsh-selection-assistant/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "native", "docs", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings", "@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

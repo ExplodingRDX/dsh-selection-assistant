@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Selection assistant",
+    "description": "Select text in any Windows app to open a floating toolbar that translates, explains, summarizes or refines it with your DSH model, or searches, copies, or quotes it into the current conversation. Turn it on and configure it under Settings > Selection assistant. It runs a small native helper process that watches mouse and keyboard input system-wide and may simulate Ctrl+C to read a selection; selected text is sent to the model you configured. Windows only."
+  }
+}

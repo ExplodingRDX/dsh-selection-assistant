@@ -1,0 +1,13 @@
+{
+  "options": ["/nologo", "/codepage:65001", "/target:winexe", "/optimize+", "/platform:x64", "/warn:4"],
+  "references": [
+    "WPF/PresentationFramework.dll",
+    "WPF/PresentationCore.dll",
+    "WPF/WindowsBase.dll",
+    "WPF/UIAutomationClient.dll",
+    "WPF/UIAutomationTypes.dll",
+    "WPF/System.Speech.dll",
+    "System.Xaml.dll",
+    "System.Web.Extensions.dll"
+  ]
+}

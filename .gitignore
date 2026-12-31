@@ -1,0 +1,9 @@
+node_modules/
+.analysis/
+*.tgz
+*.log
+.DS_Store
+Thumbs.db
+
+# Local handoff notes (not part of the published plugin)
+HANDOFF.md
